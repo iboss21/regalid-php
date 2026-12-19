@@ -4,23 +4,13 @@ Official PHP client for [Regal ID](https://regalid.com) identity verification: c
 
 - PHP 8.1+, any PSR-18 HTTP client (Guzzle is used automatically when installed)
 - MIT licence, version 0.1.0
-- Not on Packagist yet. Until it is, install from this repository (see below).
+- On Packagist: https://packagist.org/packages/regalid/regalid-php
 
 ## Install
 
 ```bash
 composer require regalid/regalid-php guzzlehttp/guzzle
 ```
-
-Before the Packagist release, add the repository first:
-
-```json
-{
-  "repositories": [{ "type": "vcs", "url": "https://github.com/iboss21/luckycheck" }]
-}
-```
-
-(Composer needs `composer.json` at a repository root, so a split repository such as `regalid/regalid-php` is the long-term home; see `sdks/PUBLISHING.md`.)
 
 ## Quickstart
 
